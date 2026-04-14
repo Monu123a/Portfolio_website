@@ -22,9 +22,9 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-col-title">Media</h4>
             <ul>
-              <li><a href="https://github.com/harshahlawat" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-              <li><a href="https://linkedin.com/in/harshahlawat" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-              <li><a href="mailto:contact@example.com">Email</a></li>
+              <li><a href="https://github.com/Monu123a" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/harsh-ahlawat-687002328/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="mailto:monuahlawatxyx@gmail.com">Email</a></li>
             </ul>
           </div>
           <div className="footer-col">
